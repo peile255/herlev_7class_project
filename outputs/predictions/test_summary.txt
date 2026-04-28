@@ -1,0 +1,32 @@
+Prediction Summary
+------------------------------------------------------------
+Input CSV   : data/splits/test.csv
+Output CSV  : outputs/predictions/test_predictions.csv
+Total cases : 276
+Accuracy    : 0.5942
+
+Classification Report
+------------------------------------------------------------
+                     precision    recall  f1-score   support
+
+ normal_superficiel     0.9000    0.8182    0.8571        22
+normal_intermediate     0.7600    0.9048    0.8261        21
+    normal_columnar     0.6000    0.7000    0.6462        30
+   light_dysplastic     0.6585    0.4909    0.5625        55
+moderate_dysplastic     0.4474    0.3864    0.4146        44
+  severe_dysplastic     0.4493    0.5254    0.4844        59
+  carcinoma_in_situ     0.6458    0.6889    0.6667        45
+
+           accuracy                         0.5942       276
+          macro avg     0.6373    0.6449    0.6368       276
+       weighted avg     0.5987    0.5942    0.5918       276
+
+Confusion Matrix
+------------------------------------------------------------
+[[18  4  0  0  0  0  0]
+ [ 1 19  0  1  0  0  0]
+ [ 0  0 21  1  0  8  0]
+ [ 1  2  3 27 15  7  0]
+ [ 0  0  2  9 17 14  2]
+ [ 0  0  6  2  5 31 15]
+ [ 0  0  3  1  1  9 31]]

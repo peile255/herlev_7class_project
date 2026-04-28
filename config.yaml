@@ -1,0 +1,60 @@
+project:
+  name: herlev_7class_project
+  task: seven_class_cervical_cell_classification
+  num_classes: 7
+  class_names:
+    - normal_superficiel
+    - normal_intermediate
+    - normal_columnar
+    - light_dysplastic
+    - moderate_dysplastic
+    - severe_dysplastic
+    - carcinoma_in_situ
+
+paths:
+  train_csv: data/splits/train.csv
+  val_csv: data/splits/val.csv
+  test_csv: data/splits/test.csv
+  checkpoint_dir: outputs/checkpoints
+  metrics_dir: outputs/metrics
+  gradcam_dir: outputs/gradcam
+  prediction_dir: outputs/predictions
+
+model:
+  name: resnet18
+  pretrained: true
+  num_classes: 7
+
+data:
+  image_size: 224
+  batch_size: 16
+  num_workers: 0
+
+train:
+  epochs: 20
+  learning_rate: 0.0001
+  optimizer: adam
+  loss: cross_entropy
+  seed: 42
+  save_best_only: true
+
+evaluate:
+  batch_size: 16
+  save_confusion_matrix: true
+  save_classification_report: true
+
+gradcam:
+  target_layer: layer4.1.conv2
+  num_samples: 10
+
+predict:
+  batch_size: 16
+
+label_map:
+  normal_superficiel: 0
+  normal_intermediate: 1
+  normal_columnar: 2
+  light_dysplastic: 3
+  moderate_dysplastic: 4
+  severe_dysplastic: 5
+  carcinoma_in_situ: 6

@@ -1,0 +1,5 @@
+image_path,true_class,pred_class,pred_prob,save_path
+data/raw/herlev/New database pictures/normal_superficiel/157185054-157185079-001-d.bmp,normal_superficiel,normal_superficiel,0.9980796575546265,outputs/gradcam_selected/00_true-normal_superficiel_pred-normal_superficiel.png
+data/raw/herlev/New database pictures/light_dysplastic/153354589-153354597-001.BMP,light_dysplastic,moderate_dysplastic,0.8442755341529846,outputs/gradcam_selected/01_true-light_dysplastic_pred-moderate_dysplastic.png
+data/raw/herlev/New database pictures/severe_dysplastic/153826963-153826982-001-d.bmp,severe_dysplastic,carcinoma_in_situ,0.9525130391120911,outputs/gradcam_selected/02_true-severe_dysplastic_pred-carcinoma_in_situ.png
+data/raw/herlev/New database pictures/carcinoma_in_situ/149315671-149315740-004.BMP,carcinoma_in_situ,carcinoma_in_situ,0.9546481370925903,outputs/gradcam_selected/03_true-carcinoma_in_situ_pred-carcinoma_in_situ.png
